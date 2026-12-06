@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T02:28:47.623Z",
+  "checkedAt": "2026-12-06T02:22:58.637Z",
   "origin": "https://macbook-catalog.chezzdev.workers.dev",
   "ready": true,
   "releaseId": "2a3547a63f02901e483ccbabc7a137d089d7a91b",
@@ -7,44 +7,44 @@
     {
       "marketId": "de",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T02:23:18.199Z",
-      "pricesCheckedAt": "2026-12-04T12:52:47.911Z",
-      "fxCheckedAt": "2026-12-04T06:15:21.954Z"
+      "inventoryCheckedAt": "2026-12-06T00:23:22.512Z",
+      "pricesCheckedAt": "2026-12-05T12:52:49.420Z",
+      "fxCheckedAt": "2026-12-05T06:15:21.992Z"
     },
     {
       "marketId": "es",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T02:25:57.999Z",
-      "pricesCheckedAt": "2026-12-04T15:59:28.844Z",
-      "fxCheckedAt": "2026-12-04T19:45:25.943Z"
+      "inventoryCheckedAt": "2026-12-06T00:26:02.927Z",
+      "pricesCheckedAt": "2026-12-05T15:59:31.791Z",
+      "fxCheckedAt": "2026-12-05T19:45:25.989Z"
     },
     {
       "marketId": "fr",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T02:24:49.781Z",
-      "pricesCheckedAt": "2026-12-04T08:58:20.070Z",
-      "fxCheckedAt": "2026-12-04T06:15:23.776Z"
+      "inventoryCheckedAt": "2026-12-06T00:24:53.101Z",
+      "pricesCheckedAt": "2026-12-05T08:58:21.501Z",
+      "fxCheckedAt": "2026-12-05T06:15:23.816Z"
     },
     {
       "marketId": "sg",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T02:15:07.021Z",
-      "pricesCheckedAt": "2026-12-04T14:55:51.644Z",
-      "fxCheckedAt": "2026-12-04T19:45:34.938Z"
+      "inventoryCheckedAt": "2026-12-06T00:23:12.111Z",
+      "pricesCheckedAt": "2026-12-05T14:55:53.510Z",
+      "fxCheckedAt": "2026-12-05T19:45:35.059Z"
     },
     {
       "marketId": "uk",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T02:23:46.547Z",
-      "pricesCheckedAt": "2026-12-04T08:29:35.177Z",
-      "fxCheckedAt": "2026-12-04T06:15:26.915Z"
+      "inventoryCheckedAt": "2026-12-06T00:23:50.053Z",
+      "pricesCheckedAt": "2026-12-05T08:29:35.431Z",
+      "fxCheckedAt": "2026-12-05T06:15:26.935Z"
     },
     {
       "marketId": "us",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-05T01:59:27.788Z",
-      "pricesCheckedAt": "2026-12-04T19:01:52.434Z",
-      "fxCheckedAt": "2026-12-04T19:45:25.967Z"
+      "inventoryCheckedAt": "2026-12-06T01:59:33.525Z",
+      "pricesCheckedAt": "2026-12-05T19:01:52.900Z",
+      "fxCheckedAt": "2026-12-05T19:45:26.010Z"
     }
   ]
 }
