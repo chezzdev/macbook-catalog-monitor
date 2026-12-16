@@ -1,69 +1,69 @@
 {
-  "checkedAt": "2026-12-16T08:31:57.039Z",
+  "checkedAt": "2026-12-16T08:58:34.657Z",
   "origin": "https://macbook-catalog.chezzdev.workers.dev",
   "ready": true,
-  "releaseId": "8a8f483f57dbcea00a77539eba32e4cde72e5582",
+  "releaseId": "8a8444e870425e4e11ca9538abb3da303c1eb77a",
   "markets": [
     {
       "marketId": "at",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:15:17.556Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:26.668Z",
       "pricesCheckedAt": "2026-12-16T05:34:42.675Z",
       "fxCheckedAt": "2026-12-16T05:34:42.326Z"
     },
     {
       "marketId": "au",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:19.408Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:28.380Z",
       "pricesCheckedAt": "2026-12-16T05:05:06.349Z",
       "fxCheckedAt": "2026-12-16T05:05:05.302Z"
     },
     {
       "marketId": "be",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:19.351Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:27.429Z",
       "pricesCheckedAt": "2026-12-16T05:34:43.236Z",
       "fxCheckedAt": "2026-12-16T05:34:42.882Z"
     },
     {
       "marketId": "ca",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.359Z",
+      "inventoryCheckedAt": "2026-12-16T08:47:18.795Z",
       "pricesCheckedAt": "2026-12-16T05:05:05.804Z",
       "fxCheckedAt": "2026-12-16T05:05:04.702Z"
     },
     {
       "marketId": "ch",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:19.700Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:27.771Z",
       "pricesCheckedAt": "2026-12-16T05:05:05.480Z",
       "fxCheckedAt": "2026-12-16T05:05:05.243Z"
     },
     {
       "marketId": "cn",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:19.799Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:27.749Z",
       "pricesCheckedAt": "2026-12-16T04:18:32.143Z",
       "fxCheckedAt": "2026-12-16T04:18:29.203Z"
     },
     {
       "marketId": "de",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:12.610Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:28.242Z",
       "pricesCheckedAt": "2026-12-15T12:53:03.253Z",
       "fxCheckedAt": "2026-12-16T06:15:22.409Z"
     },
     {
       "marketId": "es",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:19.818Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:28.719Z",
       "pricesCheckedAt": "2026-12-15T15:59:47.466Z",
       "fxCheckedAt": "2026-12-15T19:45:26.627Z"
     },
     {
       "marketId": "fr",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:15:22.444Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:29.577Z",
       "pricesCheckedAt": "2026-12-15T08:58:33.891Z",
       "fxCheckedAt": "2026-12-16T06:15:24.198Z"
     },
@@ -77,77 +77,77 @@
     {
       "marketId": "ie",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.865Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.225Z",
       "pricesCheckedAt": "2026-12-16T05:34:45.225Z",
       "fxCheckedAt": "2026-12-16T05:34:43.822Z"
     },
     {
       "marketId": "it",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.358Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:30.751Z",
       "pricesCheckedAt": "2026-12-16T05:05:06.171Z",
       "fxCheckedAt": "2026-12-16T05:05:05.873Z"
     },
     {
       "marketId": "jp",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.171Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.906Z",
       "pricesCheckedAt": "2026-12-16T05:05:06.903Z",
       "fxCheckedAt": "2026-12-16T05:05:05.889Z"
     },
     {
       "marketId": "kr",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:14:52.296Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.127Z",
       "pricesCheckedAt": "2026-12-16T05:05:07.539Z",
       "fxCheckedAt": "2026-12-16T05:05:07.191Z"
     },
     {
       "marketId": "nl",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:21.201Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.238Z",
       "pricesCheckedAt": "2026-12-16T05:05:06.739Z",
       "fxCheckedAt": "2026-12-16T05:05:06.503Z"
     },
     {
       "marketId": "nz",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.788Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:32.143Z",
       "pricesCheckedAt": "2026-12-16T05:34:46.541Z",
       "fxCheckedAt": "2026-12-16T05:34:44.529Z"
     },
     {
       "marketId": "pl",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:21.490Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.467Z",
       "pricesCheckedAt": "2026-12-16T05:05:09.693Z",
       "fxCheckedAt": "2026-12-16T05:05:07.636Z"
     },
     {
       "marketId": "sg",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:20.917Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:31.739Z",
       "pricesCheckedAt": "2026-12-15T14:56:05.101Z",
       "fxCheckedAt": "2026-12-15T19:45:36.663Z"
     },
     {
       "marketId": "tw",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:14:07.172Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:32.749Z",
       "pricesCheckedAt": "2026-12-16T05:34:47.091Z",
       "fxCheckedAt": "2026-12-16T05:34:46.068Z"
     },
     {
       "marketId": "uk",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:16:21.096Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:33.114Z",
       "pricesCheckedAt": "2026-12-16T08:29:42.938Z",
       "fxCheckedAt": "2026-12-16T06:15:27.439Z"
     },
     {
       "marketId": "us",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T08:14:32.251Z",
+      "inventoryCheckedAt": "2026-12-16T08:58:21.552Z",
       "pricesCheckedAt": "2026-12-15T19:02:04.876Z",
       "fxCheckedAt": "2026-12-15T19:45:26.632Z"
     }
