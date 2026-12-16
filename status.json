@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-16T09:48:19.958Z",
+  "checkedAt": "2026-12-16T09:54:25.942Z",
   "origin": "https://macbook-catalog.chezzdev.workers.dev",
   "ready": true,
-  "releaseId": "5128e7ce036e9637212ddd0e6fc813edf84361f5",
+  "releaseId": "0617f173637075d3108ea6fb88bd8b83c1c523ac",
   "markets": [
     {
       "marketId": "at",
@@ -28,7 +28,7 @@
     {
       "marketId": "ca",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T09:22:47.263Z",
+      "inventoryCheckedAt": "2026-12-16T09:53:56.333Z",
       "pricesCheckedAt": "2026-12-16T05:05:05.804Z",
       "fxCheckedAt": "2026-12-16T05:05:04.702Z"
     },
@@ -70,7 +70,7 @@
     {
       "marketId": "hk",
       "ready": true,
-      "inventoryCheckedAt": "2026-12-16T09:18:26.376Z",
+      "inventoryCheckedAt": "2026-12-16T09:54:00.679Z",
       "pricesCheckedAt": "2026-12-16T04:18:30.365Z",
       "fxCheckedAt": "2026-12-16T04:18:29.829Z"
     },
